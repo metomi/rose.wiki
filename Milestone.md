@@ -1,6 +1,6 @@
 ## next-release
 
-This will be renamed to the release tag near the time of the release. Any normally closed issues and pull requests should be marked against this milestone. If you are working on an issue and there is a good chance that it will make the release, you should move the issue to this milestone.
+This will be renamed to the release tag near the time of the release. Any normally closed issues and pull requests should be marked against this milestone. If you are working on an issue and there is a good chance that it will make the release, you should move the issue to this milestone. You can also mark an issue on this milestone to block the next release.
 
 ## soon
 
@@ -8,7 +8,7 @@ The due date of this milestone will be continuously adjusted (1st working day of
 
 ## later
 
-Similar to `soon`, but with a due date adjusted to 6-9 months in the future. Medium priority issues and fixes that require some major work should be marked against this milestone.
+Similar to `soon`, but with a due date adjusted to 1 year in the future. Medium priority issues and fixes that require some major work should be marked against this milestone.
 
 ## some-day
 
